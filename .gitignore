@@ -1,0 +1,12 @@
+.venv/
+data/
+output/
+__pycache__/
+*.pyc
+.env
+.venv/
+data/
+output/
+__pycache__/
+*.pyc
+.env
